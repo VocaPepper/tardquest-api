@@ -90,7 +90,8 @@ module.exports = {
 
   // ── CORS ─────────────────────────────────────────────────
   corsOrigins: [
-    'http://localhost:3000',
+    // Set to your own domain(s) if you host your own TardQuest API.
+    'https://vocapepper.com', 'https://milklounge.wang', 'https://tardquest.online'
   ],
 
 };
